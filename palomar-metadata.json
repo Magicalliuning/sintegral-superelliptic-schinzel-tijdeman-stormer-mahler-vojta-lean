@@ -1,0 +1,43 @@
+{
+  "schema_version": 3,
+  "title": "Unconditional Sharp Affine Granville–Langevin (d ≥ 2), Arbitrary-Degree Størmer–Mahler, Full S-Integral & Integer Schinzel–Tijdeman Superelliptic Equations, S-Integral k-Full Polynomial Values, and Sharp S-Integral GPF Bounds (via Vojta)",
+  "repository": "Magicalliuning/sintegral-superelliptic-schinzel-tijdeman-stormer-mahler-vojta-lean",
+  "license": "Apache-2.0",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "upstream_dependencies": [
+    {
+      "name": "Arithmetic",
+      "repository": "lsernau/abc-lean",
+      "rev": "6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+      "license": "MIT",
+      "declarations": [
+        "Theorems.vojta_truncated",
+        "Theorems.Bridge.radical_factorial_le"
+      ],
+      "independent_verification": "https://math.mit.edu/~drew/abc-lean/"
+    }
+  ],
+  "target": {
+    "source": "Sharp affine Granville–Langevin (d ≥ 2), arbitrary-degree Størmer–Mahler S-unit polynomials, full S-integral and classical Schinzel–Tijdeman / Bugeaud–Shorey superelliptic equations, S-integral k-full polynomial values, and sharp S-integral polynomial GPF lower bounds",
+    "declarations": [
+      "M16.unconditional_affine_granville_langevin",
+      "M16.unconditional_stormer_mahler_sunit_poly",
+      "M16.unconditional_sintegral_superelliptic_uniform_x",
+      "M16.unconditional_schinzel_tijdeman_sintegral",
+      "M16.unconditional_schinzel_tijdeman_int",
+      "M16.unconditional_sintegral_poly_kfull",
+      "M16.unconditional_sintegral_poly_gpf_lower_bound"
+    ],
+    "msc": ["11D41", "11D61", "11G30", "11J97", "11N32"]
+  },
+  "verified_modules": {
+    "M16.Statement": {"lines": 131, "elapsed_sec": 37.24, "peak_rss_gib": 6.57},
+    "M16.VojtaHomog": {"lines": 574, "elapsed_sec": 147.12, "peak_rss_gib": 7.07},
+    "M16.SIntegralSuperelliptic": {"lines": 1224, "elapsed_sec": 135.28, "peak_rss_gib": 6.69},
+    "M16.Audit": {"lines": 49, "elapsed_sec": 342.26, "peak_rss_gib": 6.40},
+    "M16": {"lines": 4, "elapsed_sec": 117.89, "peak_rss_gib": 6.80}
+  },
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "palomar_status": "manifest_prepared_not_yet_submitted"
+}

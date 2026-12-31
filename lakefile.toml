@@ -1,0 +1,6 @@
+name = "M16"
+defaultTargets = ["M16"]
+
+[[lean_lib]]
+name = "M16"
+roots = ["M16"]

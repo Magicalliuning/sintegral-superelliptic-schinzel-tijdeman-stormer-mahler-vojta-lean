@@ -1,0 +1,36 @@
+{
+  "challenge_module": "M16.Statement",
+  "solution_module": "M16.SIntegralSuperelliptic",
+  "audit_module": "M16.Audit",
+  "theorem_names": [
+    "M16.unconditional_affine_granville_langevin",
+    "M16.unconditional_stormer_mahler_sunit_poly",
+    "M16.unconditional_sintegral_superelliptic_uniform_x",
+    "M16.unconditional_schinzel_tijdeman_sintegral",
+    "M16.unconditional_schinzel_tijdeman_int",
+    "M16.unconditional_sintegral_poly_kfull",
+    "M16.unconditional_sintegral_poly_gpf_lower_bound"
+  ],
+  "definition_names": [
+    "M16.binaryFormEval",
+    "M16.intRad",
+    "M16.maxPrimeFac",
+    "M16.ratHeight",
+    "M16.IsSInt",
+    "M16.IsSUnitRat",
+    "M16.IsKFullOutside",
+    "M16.AffineGranvilleLangevinStmt",
+    "M16.StormerMahlerSUnitPolyStmt",
+    "M16.SIntegralSuperellipticUniformXStmt",
+    "M16.SchinzelTijdemanSIntegralStmt",
+    "M16.SchinzelTijdemanIntStmt",
+    "M16.SIntegralPolyKFullStmt",
+    "M16.SIntegralPolyGPFLowerBoundStmt"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

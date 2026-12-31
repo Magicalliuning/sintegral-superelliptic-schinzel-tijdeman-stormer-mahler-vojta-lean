@@ -1,0 +1,88 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Unconditional Sharp Affine Granville–Langevin (d ≥ 2), Arbitrary-Degree Størmer–Mahler, Full S-Integral & Integer Schinzel–Tijdeman Superelliptic Equations, S-Integral k-Full Polynomial Values, and Sharp S-Integral GPF Bounds (via Vojta)"
+  description: >-
+    Unconditional Lean 4 (v4.36.0) formalization applying lsernau/abc-lean's
+    Theorems.vojta_truncated on P^1_Q and Chebyshev's primorial bound
+    Theorems.Bridge.radical_factorial_le to prove: (1) the sharp affine / S-integral
+    Granville–Langevin radical lower bound for all squarefree binary forms of degree
+    d ≥ 2 (including quadratics); (2) the arbitrary-degree Størmer–Mahler S-unit
+    polynomial finiteness theorem over Z_S; (3) full S-integral superelliptic
+    finiteness f(x) = b y^m with simultaneous varying S-unit b and varying exponent m;
+    (4–5) complete S-integral and classical integer Schinzel–Tijdeman / Bugeaud–Shorey
+    simultaneous finiteness of triples (x, y, m); (6) fixed-k and simultaneous (x, k)
+    finiteness of S-integral k-full / powerful polynomial values; and (7) sharp
+    S-integral polynomial greatest prime factor lower bounds across all d ≥ 2.
+  authors:
+    - "Magicalliuning"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Magicalliuning"
+
+classification:
+  arxiv:
+    - "math.NT"
+  msc2020:
+    - "11D41"
+    - "11D61"
+    - "11G30"
+    - "11J97"
+    - "11N32"
+
+sources:
+  - title: "On the equation y^m = P(x)"
+    authors:
+      - "A. Schinzel"
+      - "R. Tijdeman"
+    year: 1976
+  - title: "On the greatest prime factor of ax^m + by^n"
+    authors:
+      - "Y. Bugeaud"
+      - "T. N. Shorey"
+    year: 2001
+  - title: "Quelques théorèmes sur l'équation de Pell x^2 - Dy^2 = ±1 et leurs applications"
+    authors:
+      - "C. Størmer"
+    year: 1897
+
+Lean:
+  version: "leanprover/lean4:v4.36.0"
+  mathlib: "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+  upstream:
+    - name: "lsernau/abc-lean"
+      rev: "6b1a33c1a32933e35fb9584b09ac00f74f4eea16"
+      declarations:
+        - "Theorems.vojta_truncated"
+        - "Theorems.Bridge.radical_factorial_le"
+
+entries:
+  - name: "M16.unconditional_affine_granville_langevin"
+    file: "M16/SIntegralSuperelliptic.lean"
+    statement: "M16.AffineGranvilleLangevinStmt"
+    status: "proved"
+  - name: "M16.unconditional_stormer_mahler_sunit_poly"
+    file: "M16/SIntegralSuperelliptic.lean"
+    statement: "M16.StormerMahlerSUnitPolyStmt"
+    status: "proved"
+  - name: "M16.unconditional_sintegral_superelliptic_uniform_x"
+    file: "M16/SIntegralSuperelliptic.lean"
+    statement: "M16.SIntegralSuperellipticUniformXStmt"
+    status: "proved"
+  - name: "M16.unconditional_schinzel_tijdeman_sintegral"
+    file: "M16/SIntegralSuperelliptic.lean"
+    statement: "M16.SchinzelTijdemanSIntegralStmt"
+    status: "proved"
+  - name: "M16.unconditional_schinzel_tijdeman_int"
+    file: "M16/SIntegralSuperelliptic.lean"
+    statement: "M16.SchinzelTijdemanIntStmt"
+    status: "proved"
+  - name: "M16.unconditional_sintegral_poly_kfull"
+    file: "M16/SIntegralSuperelliptic.lean"
+    statement: "M16.SIntegralPolyKFullStmt"
+    status: "proved"
+  - name: "M16.unconditional_sintegral_poly_gpf_lower_bound"
+    file: "M16/SIntegralSuperelliptic.lean"
+    statement: "M16.SIntegralPolyGPFLowerBoundStmt"
+    status: "proved"
